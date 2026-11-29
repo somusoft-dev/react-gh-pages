@@ -30,9 +30,9 @@ target experience, release scope, and acceptance criteria.
 
 Version 1 will replace the placeholder experience with application content
 that can be understood without React development knowledge, while remaining
-statically hosted and requiring no server-side infrastructure.
+statically hosted and requiring no server-side infrastructure. Looks Good
 
-## Goals
+## New Goals
 
 - Replace template content with a purposeful, branded first experience
 - Keep the application responsive across mobile and desktop browsers
