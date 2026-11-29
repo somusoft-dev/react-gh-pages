@@ -3,7 +3,7 @@ title: Azure CI CD Workflow PRD
 description: Requirements for validating and deploying the React site through GitHub Actions
 author: somusoft-dev
 ms.date: 2026-11-29
-ms.topic: concept
+ms.topic: concepts for azure
 keywords:
   - GitHub Actions
   - Azure Static Web Apps
