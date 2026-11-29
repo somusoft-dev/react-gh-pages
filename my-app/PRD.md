@@ -16,7 +16,7 @@ estimated_reading_time: 8
 This repository contains a Create React App starter deployed to GitHub Pages at
 `https://somusoft-dev.github.io/react-gh-pages/`. The current experience is a
 single-page React template that displays the React logo, a development
-instruction, and a link to React documentation.
+instruction, and a link to React documentation. Blah Blah Blah
 
 The product requirement for version 1 is to turn this deployable starter into
 a clear, branded web experience while preserving the existing React, testing,
@@ -30,9 +30,9 @@ target experience, release scope, and acceptance criteria.
 
 Version 1 will replace the placeholder experience with application content
 that can be understood without React development knowledge, while remaining
-statically hosted and requiring no server-side infrastructure.
+statically hosted and requiring no server-side infrastructure. Looks Good
 
-## Goals
+## New Goals
 
 - Replace template content with a purposeful, branded first experience
 - Keep the application responsive across mobile and desktop browsers
